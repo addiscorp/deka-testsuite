@@ -9,7 +9,9 @@ permissions:
 
 jobs:
   request-deploy:
-    runs-on: ubuntu-latest
+    # Our runners, never GitHub's (Sami, 12 Nov: "we do not use github for
+    # private repos. self-hosted."): gh is on the hosts.
+    runs-on: host-linux-x64
     steps:
       - name: Request testsuite-site deployment
         env:
